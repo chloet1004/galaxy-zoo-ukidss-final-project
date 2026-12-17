@@ -1,0 +1,62 @@
+{
+  "search_seed": 2026,
+  "random_trial_count": 3,
+  "search_space": {
+    "lr": {
+      "distribution": "log-uniform",
+      "bounds": [
+        0.0003,
+        0.003
+      ]
+    },
+    "weight_decay": {
+      "zero_probability": 0.2,
+      "nonzero_distribution": "log-uniform",
+      "nonzero_bounds": [
+        1e-06,
+        0.01
+      ]
+    },
+    "dropout": {
+      "distribution": "uniform",
+      "choices": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4
+      ]
+    }
+  },
+  "baseline": {
+    "trial_id": "baseline",
+    "lr": 0.001,
+    "weight_decay": 0.0,
+    "dropout": 0.0
+  },
+  "random_trials": [
+    {
+      "trial_id": "trial-02",
+      "lr": 0.0022974234527541873,
+      "weight_decay": 0.0003061515199098246,
+      "dropout": 0.3
+    },
+    {
+      "trial_id": "trial-08",
+      "lr": 0.0019153897359098818,
+      "weight_decay": 0.00011333138246691261,
+      "dropout": 0.0
+    },
+    {
+      "trial_id": "trial-04",
+      "lr": 0.0016910140378359627,
+      "weight_decay": 9.114572787088188e-06,
+      "dropout": 0.4
+    }
+  ],
+  "selection": {
+    "source_report": "../search_results.json",
+    "source_train_seed": 596,
+    "ranking_metric": "validation_macro_f1"
+  }
+}

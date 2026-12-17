@@ -1,0 +1,20 @@
+[
+  {
+    "image": "smooth.jpg",
+    "source_shard": "train-00002-of-00013.parquet",
+    "source_row": "311",
+    "galaxy_id": "524482bc3ae74054bf008416.jpg",
+    "label": "smooth",
+    "vote_fraction": "0.824999988079071",
+    "votes": "40"
+  },
+  {
+    "image": "featured-or-disk.jpg",
+    "source_shard": "train-00001-of-00013.parquet",
+    "source_row": "661",
+    "galaxy_id": "524482bc3ae74054bf00886d.jpg",
+    "label": "featured-or-disk",
+    "vote_fraction": "0.7749999761581421",
+    "votes": "40"
+  }
+]

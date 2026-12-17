@@ -1,0 +1,27 @@
+{
+  "trial_id": "trial-09",
+  "checkpoint": "checkpoints/trial-09.pt",
+  "best_epoch": 11,
+  "split_seed": 596,
+  "train_seed": 596,
+  "test_images": 180,
+  "label_order": [
+    "smooth",
+    "featured-or-disk"
+  ],
+  "macro_f1": 0.7666666666666667,
+  "per_class_recall": {
+    "smooth": 0.7666666666666667,
+    "featured-or-disk": 0.7666666666666667
+  },
+  "confusion_matrix": [
+    [
+      69,
+      21
+    ],
+    [
+      21,
+      69
+    ]
+  ]
+}

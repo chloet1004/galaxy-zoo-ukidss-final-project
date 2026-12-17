@@ -1,0 +1,69 @@
+{
+  "device": "cpu",
+  "train_seeds": [
+    596,
+    597,
+    598
+  ],
+  "selected_trial_id": "trial-09",
+  "selection_metric": "mean_validation_macro_f1",
+  "configurations": [
+    {
+      "trial_id": "trial-09",
+      "lr": 0.0015857445573419983,
+      "weight_decay": 0.0,
+      "dropout": 0.4,
+      "validation_macro_f1_by_seed": {
+        "596": 0.7833266458841321,
+        "597": 0.8204264870931537,
+        "598": 0.7821972635040799
+      },
+      "mean_validation_macro_f1": 0.7953167988271219,
+      "sample_std": 0.02175295864366646
+    },
+    {
+      "trial_id": "trial-04",
+      "lr": 0.0016910140378359627,
+      "weight_decay": 9.114572787088188e-06,
+      "dropout": 0.4,
+      "validation_macro_f1_by_seed": {
+        "596": 0.7825211437776882,
+        "597": 0.8141368628555337,
+        "598": 0.7536087605774017
+      },
+      "mean_validation_macro_f1": 0.7834222557368745,
+      "sample_std": 0.03027411094351481
+    },
+    {
+      "trial_id": "baseline",
+      "lr": 0.001,
+      "weight_decay": 0.0,
+      "dropout": 0.0,
+      "validation_macro_f1_by_seed": {
+        "596": 0.7321428571428572,
+        "597": 0.785687429502444,
+        "598": 0.7608805668016194
+      },
+      "mean_validation_macro_f1": 0.7595702844823069,
+      "sample_std": 0.026796323201327136
+    },
+    {
+      "trial_id": "trial-02",
+      "lr": 0.0022974234527541873,
+      "weight_decay": 0.0003061515199098246,
+      "dropout": 0.3,
+      "validation_macro_f1_by_seed": {
+        "596": 0.7886540600667409,
+        "597": 0.7879464285714286,
+        "598": 0.6965552339451
+      },
+      "mean_validation_macro_f1": 0.7577185741944231,
+      "sample_std": 0.05297018811014499
+    }
+  ],
+  "search_results_by_seed": {
+    "596": "search_results.json",
+    "597": "seed-597/search_results.json",
+    "598": "seed-598/search_results.json"
+  }
+}

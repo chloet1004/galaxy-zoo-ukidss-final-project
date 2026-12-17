@@ -1,0 +1,52 @@
+{
+  "training": {
+    "split_seed": 596,
+    "seed": 596,
+    "train_size": 840,
+    "validation_size": 180,
+    "test_size": 180,
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "batch_size": 32,
+    "optimizer_updates": 324,
+    "validate_every_updates": 27,
+    "augmentation": false,
+    "device": "cpu",
+    "torch_version": "2.14.1+cpu",
+    "manifest_sha256": "327bff208ca535fff8956d004aa4b48abebc2e375821cc43aeab8a3b0bf6ef86",
+    "best_update": 297,
+    "validation_loss": [
+      0.6878529787063599,
+      0.6746408939361572,
+      0.6851986646652222,
+      0.6530791521072388,
+      0.6472069621086121,
+      0.6333190202713013,
+      0.6196372509002686,
+      0.5978590250015259,
+      0.6084933280944824,
+      0.571391224861145,
+      0.52890545129776,
+      0.5518117547035217
+    ]
+  },
+  "label_order": [
+    "smooth",
+    "featured-or-disk"
+  ],
+  "macro_f1": 0.7098214285714286,
+  "per_class_recall": {
+    "smooth": 0.7777777777777778,
+    "featured-or-disk": 0.6444444444444445
+  },
+  "confusion_matrix": [
+    [
+      70,
+      20
+    ],
+    [
+      32,
+      58
+    ]
+  ]
+}

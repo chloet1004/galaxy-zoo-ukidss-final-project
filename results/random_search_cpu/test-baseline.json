@@ -1,0 +1,27 @@
+{
+  "trial_id": "baseline",
+  "checkpoint": "checkpoints/baseline.pt",
+  "best_epoch": 11,
+  "split_seed": 596,
+  "train_seed": 596,
+  "test_images": 180,
+  "label_order": [
+    "smooth",
+    "featured-or-disk"
+  ],
+  "macro_f1": 0.7263504079923055,
+  "per_class_recall": {
+    "smooth": 0.8,
+    "featured-or-disk": 0.6555555555555556
+  },
+  "confusion_matrix": [
+    [
+      72,
+      18
+    ],
+    [
+      31,
+      59
+    ]
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "device": "cpu",
+  "selected_trial_id": "trial-09",
+  "split_seed": 596,
+  "test_images": 180,
+  "paired": [
+    {
+      "seed": 596,
+      "baseline": {
+        "trial_id": "baseline",
+        "checkpoint": "checkpoints/baseline.pt",
+        "best_epoch": 11,
+        "split_seed": 596,
+        "train_seed": 596,
+        "test_images": 180,
+        "label_order": [
+          "smooth",
+          "featured-or-disk"
+        ],
+        "macro_f1": 0.7263504079923055,
+        "per_class_recall": {
+          "smooth": 0.8,
+          "featured-or-disk": 0.6555555555555556
+        },
+        "confusion_matrix": [
+          [
+            72,
+            18
+          ],
+          [
+            31,
+            59
+          ]
+        ]
+      },
+      "selected": {
+        "trial_id": "trial-09",
+        "checkpoint": "checkpoints/trial-09.pt",
+        "best_epoch": 11,
+        "split_seed": 596,
+        "train_seed": 596,
+        "test_images": 180,
+        "label_order": [
+          "smooth",
+          "featured-or-disk"
+        ],
+        "macro_f1": 0.7666666666666667,
+        "per_class_recall": {
+          "smooth": 0.7666666666666667,
+          "featured-or-disk": 0.7666666666666667
+        },
+        "confusion_matrix": [
+          [
+            69,
+            21
+          ],
+          [
+            21,
+            69
+          ]
+        ]
+      },
+      "delta_macro_f1": 0.04031625867436117
+    },
+    {
+      "seed": 597,
+      "baseline": {
+        "trial_id": "baseline",
+        "checkpoint": "checkpoints/baseline.pt",
+        "best_epoch": 12,
+        "split_seed": 596,
+        "train_seed": 597,
+        "test_images": 180,
+        "label_order": [
+          "smooth",
+          "featured-or-disk"
+        ],
+        "macro_f1": 0.7696557320765317,
+        "per_class_recall": {
+          "smooth": 0.6666666666666666,
+          "featured-or-disk": 0.8777777777777778
+        },
+        "confusion_matrix": [
+          [
+            60,
+            30
+          ],
+          [
+            11,
+            79
+          ]
+        ]
+      },
+      "selected": {
+        "trial_id": "trial-09",
+        "checkpoint": "checkpoints/trial-09.pt",
+        "best_epoch": 12,
+        "split_seed": 596,
+        "train_seed": 597,
+        "test_images": 180,
+        "label_order": [
+          "smooth",
+          "featured-or-disk"
+        ],
+        "macro_f1": 0.7813833265859051,
+        "per_class_recall": {
+          "smooth": 0.6888888888888889,
+          "featured-or-disk": 0.8777777777777778
+        },
+        "confusion_matrix": [
+          [
+            62,
+            28
+          ],
+          [
+            11,
+            79
+          ]
+        ]
+      },
+      "delta_macro_f1": 0.01172759450937344
+    },
+    {
+      "seed": 598,
+      "baseline": {
+        "trial_id": "baseline",
+        "checkpoint": "checkpoints/baseline.pt",
+        "best_epoch": 12,
+        "split_seed": 596,
+        "train_seed": 598,
+        "test_images": 180,
+        "label_order": [
+          "smooth",
+          "featured-or-disk"
+        ],
+        "macro_f1": 0.751131221719457,
+        "per_class_recall": {
+          "smooth": 0.6222222222222222,
+          "featured-or-disk": 0.8888888888888888
+        },
+        "confusion_matrix": [
+          [
+            56,
+            34
+          ],
+          [
+            10,
+            80
+          ]
+        ]
+      },
+      "selected": {
+        "trial_id": "trial-09",
+        "checkpoint": "checkpoints/trial-09.pt",
+        "best_epoch": 12,
+        "split_seed": 596,
+        "train_seed": 598,
+        "test_images": 180,
+        "label_order": [
+          "smooth",
+          "featured-or-disk"
+        ],
+        "macro_f1": 0.7490628582050249,
+        "per_class_recall": {
+          "smooth": 0.6888888888888889,
+          "featured-or-disk": 0.8111111111111111
+        },
+        "confusion_matrix": [
+          [
+            62,
+            28
+          ],
+          [
+            17,
+            73
+          ]
+        ]
+      },
+      "delta_macro_f1": -0.00206836351443207
+    }
+  ],
+  "mean_paired_delta": 0.016658496556434182,
+  "sample_std_paired_delta": 0.021618265327494873
+}

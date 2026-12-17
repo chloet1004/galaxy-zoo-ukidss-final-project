@@ -1,0 +1,6 @@
+/data/
+/.venv/
+__pycache__/
+*.pt
+/results/demo_predictions.json
+/results/reproduction/

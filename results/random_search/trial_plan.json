@@ -1,0 +1,129 @@
+{
+  "search_seed": 2026,
+  "random_trial_count": 15,
+  "search_space": {
+    "lr": {
+      "distribution": "log-uniform",
+      "bounds": [
+        0.0003,
+        0.003
+      ]
+    },
+    "weight_decay": {
+      "zero_probability": 0.2,
+      "nonzero_distribution": "log-uniform",
+      "nonzero_bounds": [
+        1e-06,
+        0.01
+      ]
+    },
+    "dropout": {
+      "distribution": "uniform",
+      "choices": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4
+      ]
+    }
+  },
+  "baseline": {
+    "trial_id": "baseline",
+    "lr": 0.001,
+    "weight_decay": 0.0,
+    "dropout": 0.0
+  },
+  "random_trials": [
+    {
+      "trial_id": "trial-01",
+      "lr": 0.00039467638319447826,
+      "weight_decay": 0.00011150410370456898,
+      "dropout": 0.0
+    },
+    {
+      "trial_id": "trial-02",
+      "lr": 0.0022974234527541873,
+      "weight_decay": 0.0003061515199098246,
+      "dropout": 0.3
+    },
+    {
+      "trial_id": "trial-03",
+      "lr": 0.0018217745771398537,
+      "weight_decay": 0.0008359031650445288,
+      "dropout": 0.3
+    },
+    {
+      "trial_id": "trial-04",
+      "lr": 0.0016910140378359627,
+      "weight_decay": 9.114572787088188e-06,
+      "dropout": 0.4
+    },
+    {
+      "trial_id": "trial-05",
+      "lr": 0.00036128083267292915,
+      "weight_decay": 2.467212028094013e-06,
+      "dropout": 0.0
+    },
+    {
+      "trial_id": "trial-06",
+      "lr": 0.0019583212795533616,
+      "weight_decay": 0.0005218621157925885,
+      "dropout": 0.1
+    },
+    {
+      "trial_id": "trial-07",
+      "lr": 0.0007487531405006011,
+      "weight_decay": 0.009900034984050052,
+      "dropout": 0.2
+    },
+    {
+      "trial_id": "trial-08",
+      "lr": 0.0019153897359098818,
+      "weight_decay": 0.00011333138246691261,
+      "dropout": 0.0
+    },
+    {
+      "trial_id": "trial-09",
+      "lr": 0.0015857445573419983,
+      "weight_decay": 0.0,
+      "dropout": 0.4
+    },
+    {
+      "trial_id": "trial-10",
+      "lr": 0.0005878183361864179,
+      "weight_decay": 0.0032055255285591143,
+      "dropout": 0.4
+    },
+    {
+      "trial_id": "trial-11",
+      "lr": 0.0006111107998608322,
+      "weight_decay": 2.9879849450734114e-05,
+      "dropout": 0.3
+    },
+    {
+      "trial_id": "trial-12",
+      "lr": 0.0007931197252875778,
+      "weight_decay": 0.00022022735623589812,
+      "dropout": 0.3
+    },
+    {
+      "trial_id": "trial-13",
+      "lr": 0.0022097672738380313,
+      "weight_decay": 0.001622545910836168,
+      "dropout": 0.4
+    },
+    {
+      "trial_id": "trial-14",
+      "lr": 0.002251929088537394,
+      "weight_decay": 0.00012549050179293597,
+      "dropout": 0.3
+    },
+    {
+      "trial_id": "trial-15",
+      "lr": 0.001099313050856174,
+      "weight_decay": 0.00011266724468798924,
+      "dropout": 0.0
+    }
+  ]
+}

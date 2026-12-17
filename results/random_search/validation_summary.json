@@ -1,0 +1,79 @@
+{
+  "selection_metric": "mean_validation_macro_f1",
+  "selected_trial_id": "trial-08",
+  "train_seeds": [
+    596,
+    597,
+    598
+  ],
+  "split_seed": 596,
+  "search_seed": 2026,
+  "sample_manifest_sha256": "327bff208ca535fff8956d004aa4b48abebc2e375821cc43aeab8a3b0bf6ef86",
+  "train_images": 840,
+  "validation_images": 180,
+  "augmented": false,
+  "device": "cuda",
+  "torch_version": "2.9.1+cu128",
+  "batch_size": 32,
+  "epochs_per_run": 12,
+  "optimizer_steps_per_run": 324,
+  "search_results_by_seed": {
+    "596": "search_results.json",
+    "597": "seed-597/search_results.json",
+    "598": "seed-598/search_results.json"
+  },
+  "configurations": [
+    {
+      "trial_id": "trial-08",
+      "lr": 0.0019153897359098818,
+      "weight_decay": 0.00011333138246691261,
+      "dropout": 0.0,
+      "validation_macro_f1_by_seed": {
+        "596": 0.775,
+        "597": 0.8082466474495551,
+        "598": 0.7950404858299596
+      },
+      "mean_validation_macro_f1": 0.7927623777598383,
+      "sample_std_validation_macro_f1": 0.016739988767711756
+    },
+    {
+      "trial_id": "trial-04",
+      "lr": 0.0016910140378359627,
+      "weight_decay": 9.114572787088188e-06,
+      "dropout": 0.4,
+      "validation_macro_f1_by_seed": {
+        "596": 0.766637856525497,
+        "597": 0.8330034636318655,
+        "598": 0.7776679841897234
+      },
+      "mean_validation_macro_f1": 0.7924364347823619,
+      "sample_std_validation_macro_f1": 0.0355623227774793
+    },
+    {
+      "trial_id": "trial-02",
+      "lr": 0.0022974234527541873,
+      "weight_decay": 0.0003061515199098246,
+      "dropout": 0.3,
+      "validation_macro_f1_by_seed": {
+        "596": 0.7987827599056018,
+        "597": 0.7969670384759995,
+        "598": 0.7465113301753936
+      },
+      "mean_validation_macro_f1": 0.7807537095189983,
+      "sample_std_validation_macro_f1": 0.02966866391347902
+    },
+    {
+      "trial_id": "baseline",
+      "lr": 0.001,
+      "weight_decay": 0.0,
+      "dropout": 0.0,
+      "validation_macro_f1_by_seed": {
+        "596": 0.7267573344899161,
+        "597": 0.7797370650434565,
+        "598": 0.7423582175005566
+      },
+      "mean_validation_macro_f1": 0.7496175390113098,
+      "sample_std_validation_macro_f1": 0.027225654702482338
+    }
+  ]
+}
