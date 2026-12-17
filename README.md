@@ -80,7 +80,9 @@ Each command compares raw RGB, the centered log Fourier magnitude of each RGB ch
 | Fourier magnitude vs. RGB at 240 / 840 images | −4.80 / −3.95 points |
 | RGB + Fourier magnitude vs. RGB at 240 / 840 images | +1.35 / +2.06 points |
 
-The augmentation gains are descriptive averages across the three splits. A fixed update budget produces more epochs and more checkpoint selection opportunities for smaller training sets under per-epoch validation. Fourier fusion improved the mean, and each training size included a seed with a decline. Differences in hardware or library versions can change individual runs. The dataset is balanced and excludes lower-agreement examples, so the results characterize this selected UKIDSS sample.
+The augmentation gains are descriptive averages across the three splits. A fixed update budget produces more epochs and more checkpoint selection opportunities for smaller training sets under per-epoch validation. Fourier fusion improved the mean, and each training size included a seed with a decline. The dataset is balanced and excludes lower-agreement examples, so the results characterize this selected UKIDSS sample.
+
+The released reference checkpoint was reproduced on Windows with Python 3.13.13 and PyTorch 2.14.1+cpu. The reference metrics matched the archived 840-image RGB run. A 240-image augmentation spot check at split seed 596 and training seed 596 matched the archived augmented macro-F1 (0.6944). The unaugmented score was 0.7222 in the rerun and 0.7111 in the archive. The archived results document the original experimental runs.
 
 ## Repository layout
 
